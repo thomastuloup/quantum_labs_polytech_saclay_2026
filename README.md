@@ -20,3 +20,6 @@ Solution of Lab 2
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/thomastuloup/quantum_labs_polytech_saclay_2026/blob/main/labs/lab2_trotterization_solution.ipynb)
 
+Graded Lab
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/thomastuloup/quantum_labs_polytech_saclay_2026/blob/main/labs/graded_lab_students.ipynb)
